@@ -75,5 +75,5 @@ Cada comando reproduz o fluxo científico completo. Compare os IDs, as previsõe
 
 O teste usa grãos da mesma base do treino. A avaliação não mede generalização para outros lotes, equipamentos ou condições de captura. As probabilidades são estimativas do modelo e sua calibração não foi avaliada. A aplicação depende das medidas morfológicas e o histórico é local à instância.
 
-A base é de Çınar e Köklü (2019), distribuída pela UCI sob CC BY 4.0. [Conjunto de dados](https://archive.ics.uci.edu/dataset/545/rice%2Bcammeo%2Band%2Bosmancik) · [Artigo de origem](https://ijisae.org/index.php/IJISAE/article/view/1068) · [Atribuição e dicionário](dados/README.md)
+A base é de Çınar e Köklü (2019), distribuída pela UCI sob CC BY 4.0. [Conjunto de dados](https://archive.ics.uci.edu/dataset/545/rice%2Bcammeo%2Band%2Bosmancik) · [Artigo de origem](https://ijisae.org/index.php/IJISAE/article/view/1068) · [Atribuição e dicionário](dados/README.md).
 
