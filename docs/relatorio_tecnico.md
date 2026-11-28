@@ -74,6 +74,8 @@ O modelo reúne `StandardScaler` e `LogisticRegression` em um Pipeline scikit-le
 
 Cada envio válido gera uma linha em `logs/previsoes.csv` com data, hora com deslocamento UTC, fuso, sete medidas, classe prevista, experimento e probabilidade. A aba Histórico mostra as linhas e permite baixar o arquivo. A aba Experimentos apresenta os seis resultados e a matriz.
 
+A aplicação está hospedada no Streamlit Community Cloud, em Linux com Python 3.14.10, Streamlit 1.67.0, scikit-learn 1.9.1 e Joblib 1.6.0. Em sessão sem login, a verificação reproduziu os três resultados abaixo e comparou as 18 métricas exibidas na aba Experimentos com as métricas persistidas. Uma submissão vazia foi rejeitada sem registrar previsão. Os três envios válidos acrescentaram três linhas, com cabeçalho único. A recarga manteve o CSV baixado idêntico e, a 390 px, os sete campos permaneceram dentro da área visível. [Aplicação hospedada](https://riceclassai-agmzxmzlwvd76dpbmj9hsw.streamlit.app/) · [Repositório acadêmico](https://github.com/ViniciusF07/riceclass_ai)
+
 | ID de teste | Classe real | Classe prevista | Probabilidade da classe prevista |
 | ---: | --- | --- | ---: |
 | 1 | Cammeo | Cammeo | [98,50%](capturas/atuais/02_resultado_cammeo.png) |
@@ -92,7 +94,7 @@ O script e o notebook compartilham a lógica dos experimentos. Na reprodução c
 
 Treino e teste vêm da mesma fonte. A base não fornece identificadores por lote ou sessão de aquisição para validação por grupo. A generalização para outros equipamentos, lotes e condições de captura exige dados externos. As diferenças entre as configurações são descritivas. As probabilidades são estimativas do modelo e sua calibração não foi avaliada.
 
-A interface depende das medidas morfológicas já extraídas. O registro é local à instância. A trava coordena threads do mesmo processo, e a reconstrução de uma instância hospedada pode apagar o histórico. As capturas documentam execução local. A validação da hospedagem e da URL está pendente.
+A interface depende das medidas morfológicas já extraídas. O registro é local à instância. A trava coordena threads do mesmo processo, e a reconstrução de uma instância hospedada pode apagar o histórico. As capturas registram a execução hospedada. A exportação permite conservar cópias do CSV.
 
 ## 11. Referências
 

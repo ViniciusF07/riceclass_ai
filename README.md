@@ -4,6 +4,8 @@ Classificação supervisionada de grãos de arroz das variedades **Cammeo** e **
 
 O objetivo é comparar modelos nas mesmas condições de avaliação e disponibilizar o escolhido em uma aplicação que registre as previsões. A base UCI 545 tem **3.810 registros, sete preditores numéricos e duas classes**. As medidas foram extraídas de imagens pelos autores da base. O formulário recebe essas medidas. [Dados, licença e atribuição](dados/README.md) · [Relatório técnico](docs/relatorio_tecnico.md)
 
+[Abrir a aplicação no Streamlit Community Cloud](https://riceclassai-agmzxmzlwvd76dpbmj9hsw.streamlit.app/) · [Repositório acadêmico no GitHub](https://github.com/ViniciusF07/riceclass_ai)
+
 ## Metodologia e resultados
 
 A divisão estratificada com semente 42 separa 3.048 registros de treino e 762 de teste fixo. Seis experimentos com três algoritmos foram comparados por F1 macro em cinco folds estratificados do treino. Depois da seleção, todos os candidatos foram avaliados nos mesmos 762 grãos.
@@ -36,9 +38,11 @@ python -m pytest -q
 python -m streamlit run app.py
 ```
 
-Abra o endereço local exibido no terminal. Preencha as sete medidas ou selecione um exemplo e aguarde o formulário carregar. Clique em **Classificar grão**. Cada envio válido mostra a classe e a probabilidade estimada e registra a previsão em `logs/previsoes.csv`. A aba **Histórico** permite baixar o CSV. A execução foi validada localmente em Windows. A URL externa será informada após a publicação e a validação do serviço.
+Abra o endereço local exibido no terminal. Preencha as sete medidas ou selecione um exemplo e aguarde o formulário carregar. Clique em **Classificar grão**. Cada envio válido mostra a classe e a probabilidade estimada e registra a previsão em `logs/previsoes.csv`. A aba **Histórico** permite baixar o CSV. Na hospedagem, o histórico é compartilhado por sessões da mesma instância e pode ser perdido após reinicialização.
 
 ## Capturas da aplicação
+
+As capturas foram feitas na aplicação hospedada. A imagem do histórico mostra os três registros da verificação.
 
 ![Formulário de classificação com sete medidas e três exemplos](docs/capturas/atuais/01_tela_inicial.png)
 
