@@ -1,0 +1,17 @@
+# Ambiente verificado com Python 3.14.3
+numpy==2.4.4
+pandas==2.3.3
+scipy==1.18.1
+matplotlib==3.11.0
+scikit-learn==1.9.1
+joblib==1.6.0
+threadpoolctl==3.8.0
+notebook==7.6.5
+ipykernel==7.4.0
+ipython==9.19.1
+nbformat==5.11.1
+nbconvert==7.17.2
+pytest==9.0.2
+tzdata==2026.6
+# Interface da Fase 02, validada com o ambiente preservado da Fase 01
+streamlit==1.67.0

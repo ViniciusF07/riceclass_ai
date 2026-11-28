@@ -1,0 +1,7 @@
+experimento,algoritmo,o_que_mudou,n_treino,n_atributos,f1_macro_cv_media,f1_macro_cv_desvio,f1_macro_teste,acuracia_teste,tempo_treino_s,observacao
+E01,Regressão logística,Referência inicial,3048,7,0.9303054620835937,0.00921716999019304,0.9138009049773756,0.916010498687664,0.010110000001077424,Referência com modelo linear e 7 atributos.
+E02,Árvore de decisão,Troca para árvore sem padronização,3048,7,0.8856453070213517,0.015033592648801957,0.8952942668696093,0.8976377952755905,0.021563400001468835,Árvore sem limite explícito de profundidade e sem padronização.
+E03,KNN,Troca para KNN com K=5; referência para E04 a E06,3048,7,0.9212462161157816,0.006896089900154972,0.9071852112066912,0.9094488188976378,0.015402099999846541,Referência de KNN para as três alterações seguintes.
+E04,KNN,K de 5 para 3 em relação a E03,3048,7,0.9165560223641028,0.007077732963699441,0.894853414663487,0.8976377952755905,0.013106799999150098,F1 macro vs. E03: -0.47 p.p. na validação e -1.23 p.p. no teste.
+E05,KNN,Remove Major_Axis_Length de E03,3048,6,0.9205296899751886,0.00653031989494967,0.9044949274735518,0.9068241469816273,0.008174599999620114,F1 macro vs. E03: -0.07 p.p. na validação e -0.27 p.p. no teste.
+E06,KNN,Usa metade do treino de E03,1524,7,0.9163556236769692,0.007892241955981105,0.8977260686205947,0.9002624671916011,0.005571599998802412,F1 macro vs. E03: -0.49 p.p. na validação e -0.95 p.p. no teste.

@@ -1,0 +1,159 @@
+{
+  "experimento": "E01",
+  "algoritmo": "Regressão logística",
+  "classificador": "LogisticRegression",
+  "hiperparametros": {
+    "C": 1.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": 0.0,
+    "max_iter": 1000,
+    "n_jobs": null,
+    "penalty": "deprecated",
+    "random_state": null,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "padronizacao": {
+    "classe": "StandardScaler",
+    "params": {
+      "copy": true,
+      "with_mean": true,
+      "with_std": true
+    }
+  },
+  "atributos_em_ordem": [
+    "Area",
+    "Perimeter",
+    "Major_Axis_Length",
+    "Minor_Axis_Length",
+    "Eccentricity",
+    "Convex_Area",
+    "Extent"
+  ],
+  "classes": [
+    "Cammeo",
+    "Osmancik"
+  ],
+  "criterio_de_selecao": "Maior F1 macro médio nos 5 folds de treino; empate por menor desvio e número.",
+  "validacao_cruzada": {
+    "f1_macro_medio": 0.9303054620835937,
+    "f1_macro_desvio": 0.00921716999019304,
+    "folds": [
+      {
+        "fold": 1,
+        "n_treino": 2438,
+        "n_validacao": 610,
+        "f1_macro": 0.9413749831813476,
+        "tempo_treino_s": 0.012823500001104549
+      },
+      {
+        "fold": 2,
+        "n_treino": 2438,
+        "n_validacao": 610,
+        "f1_macro": 0.9279037103614709,
+        "tempo_treino_s": 0.009846999999354011
+      },
+      {
+        "fold": 3,
+        "n_treino": 2438,
+        "n_validacao": 610,
+        "f1_macro": 0.9330964288847943,
+        "tempo_treino_s": 0.010002499999245629
+      },
+      {
+        "fold": 4,
+        "n_treino": 2439,
+        "n_validacao": 609,
+        "f1_macro": 0.9328851664095217,
+        "tempo_treino_s": 0.010291000000506756
+      },
+      {
+        "fold": 5,
+        "n_treino": 2439,
+        "n_validacao": 609,
+        "f1_macro": 0.9162670215808346,
+        "tempo_treino_s": 0.009547700001348858
+      }
+    ]
+  },
+  "teste_fixo": {
+    "n_treino": 3048,
+    "n_teste": 762,
+    "atributos": [
+      "Area",
+      "Perimeter",
+      "Major_Axis_Length",
+      "Minor_Axis_Length",
+      "Eccentricity",
+      "Convex_Area",
+      "Extent"
+    ],
+    "hiperparametros": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": 0.0,
+      "max_iter": 1000,
+      "n_jobs": null,
+      "penalty": "deprecated",
+      "random_state": null,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "f1_macro": 0.9138009049773756,
+    "acuracia": 0.916010498687664,
+    "tempo_treino_s": 0.010110000001077424,
+    "por_classe": {
+      "Cammeo": {
+        "precision": 0.9171974522292994,
+        "recall": 0.8834355828220859,
+        "f1-score": 0.9,
+        "support": 326.0
+      },
+      "Osmancik": {
+        "precision": 0.9151785714285714,
+        "recall": 0.9403669724770642,
+        "f1-score": 0.9276018099547512,
+        "support": 436.0
+      }
+    },
+    "matriz_confusao": [
+      [
+        288,
+        38
+      ],
+      [
+        26,
+        410
+      ]
+    ]
+  },
+  "n_treino_final": 3048,
+  "tempo_retreino_s": 0.011209100000996841,
+  "previsoes_iguais_apos_joblib": true,
+  "sha256_modelo": "b8181caee14ddcba75bf6c5381e245ea06f3fc5a35472e5fa98ebd4d6d3b0407",
+  "data_treinamento": "2026-11-28T15:45:50-03:00",
+  "python": "3.14.3",
+  "versoes": {
+    "numpy": "2.4.4",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "notebook": "7.6.5",
+    "nbconvert": "7.17.2",
+    "pytest": "9.0.2",
+    "streamlit": "1.67.0"
+  },
+  "sha256_modelo_pkl": "5cd4c5a2d8e066cf71c3390c734067c3ad65a1eac1dd4c80d1312f1c6c2bb27e"
+}

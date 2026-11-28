@@ -1,0 +1,84 @@
+{
+  "registros": 3810,
+  "colunas": 8,
+  "tipos": {
+    "Area": "int64",
+    "Perimeter": "float64",
+    "Major_Axis_Length": "float64",
+    "Minor_Axis_Length": "float64",
+    "Eccentricity": "float64",
+    "Convex_Area": "int64",
+    "Extent": "float64",
+    "Class": "object"
+  },
+  "classes": {
+    "Osmancik": 2180,
+    "Cammeo": 1630
+  },
+  "ausentes": {
+    "Area": 0,
+    "Perimeter": 0,
+    "Major_Axis_Length": 0,
+    "Minor_Axis_Length": 0,
+    "Eccentricity": 0,
+    "Convex_Area": 0,
+    "Extent": 0,
+    "Class": 0
+  },
+  "duplicatas_extras": 0,
+  "linhas_com_atributos_repetidos": 0,
+  "grupos_de_atributos_com_classes_conflitantes": 0,
+  "nao_finitos_por_atributo": {
+    "Area": 0,
+    "Perimeter": 0,
+    "Major_Axis_Length": 0,
+    "Minor_Axis_Length": 0,
+    "Eccentricity": 0,
+    "Convex_Area": 0,
+    "Extent": 0
+  },
+  "medidas_nao_positivas": 0,
+  "proporcoes_fora_de_0_a_1": 0,
+  "eixo_maior_menor_que_eixo_menor": 0,
+  "area_maior_que_area_convexa": 0,
+  "extremos_por_atributo": {
+    "Area": 4,
+    "Perimeter": 0,
+    "Major_Axis_Length": 0,
+    "Minor_Axis_Length": 65,
+    "Eccentricity": 21,
+    "Convex_Area": 3,
+    "Extent": 0
+  },
+  "linhas_com_algum_extremo": 85,
+  "cercas_1_5_iqr": {
+    "Area": {
+      "inferior": 7501.25,
+      "superior": 17819.25
+    },
+    "Perimeter": {
+      "inferior": 339.8362617492676,
+      "superior": 569.9922370910645
+    },
+    "Major_Axis_Length": {
+      "inferior": 130.55898094177246,
+      "superior": 247.34531211853027
+    },
+    "Minor_Axis_Length": {
+      "inferior": 71.6137228012085,
+      "superior": 101.2616491317749
+    },
+    "Eccentricity": {
+      "inferior": 0.8271218314766884,
+      "superior": 0.9478676691651344
+    },
+    "Convex_Area": {
+      "inferior": 7639.625,
+      "superior": 18270.625
+    },
+    "Extent": {
+      "inferior": 0.40731330960989,
+      "superior": 0.9181105121970177
+    }
+  }
+}

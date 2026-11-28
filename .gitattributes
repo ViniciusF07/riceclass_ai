@@ -1,0 +1,3 @@
+# Preserve byte a byte os arquivos extraídos do ZIP, inclusive as quebras de linha.
+/dados/rice_original.arff -text
+/dados/Citation_Request.txt -text
