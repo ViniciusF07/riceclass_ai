@@ -2,7 +2,7 @@
 
 ## 1. Contexto e objetivo
 
-Este trabalho das disciplinas de MLOps e Mineração de Dados, na Faculdade Estadual Piauí, Instituto de Tecnologia (PIT), compara classificadores supervisionados de grãos de arroz das variedades Cammeo e Osmancik. O objetivo é avaliar seis configurações com partições comuns, selecionar um modelo com dados de treinamento e disponibilizá-lo em um aplicativo Streamlit que registre a inferência. A orientação é de Douglas Lopes de Sousa Mendes.
+Este trabalho das disciplinas de MLOps e Mineração de Dados, na Faculdade Estadual Piauí Instituto de Tecnologia (PIT), compara classificadores supervisionados de grãos de arroz das variedades Cammeo e Osmancik. O objetivo é avaliar seis configurações com partições comuns, selecionar um modelo com dados de treinamento e disponibilizá-lo em um aplicativo Streamlit que registre a inferência. A orientação é de Douglas Lopes de Sousa Mendes.
 
 ## 2. Base, origem e licença
 
